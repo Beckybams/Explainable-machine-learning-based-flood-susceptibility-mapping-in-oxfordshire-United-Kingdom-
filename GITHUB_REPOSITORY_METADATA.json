@@ -1,0 +1,32 @@
+{
+    "project_title": "Explainable Machine Learning-Based Flood Susceptibility Mapping in Oxfordshire, United Kingdom, Incorporating Rainfall-Extreme Predictors",
+    "recommended_repository_name": "oxfordshire-flood-susceptibility-ml",
+    "description": "Explainable machine-learning workflow for spatial flood susceptibility mapping in Oxfordshire, UK, incorporating rainfall-extreme predictors and spatial validation.",
+    "topics": [
+        "flood-susceptibility",
+        "machine-learning",
+        "explainable-ai",
+        "geospatial",
+        "gis",
+        "oxfordshire",
+        "flood-risk",
+        "spatial-cross-validation",
+        "rainfall-extremes",
+        "random-forest",
+        "xgboost",
+        "lightgbm",
+        "shap",
+        "remote-sensing",
+        "python"
+    ],
+    "study_area": "Oxfordshire, United Kingdom",
+    "analysis_crs": "EPSG:27700",
+    "pixel_size_m": 30,
+    "github_zip": "C:\\Users\\desmo\\Explainable Machine Learning-Based Flood Susceptibility Mapping in Oxfordshire, United Kingdom, Incorporating Rainfall-Extreme Predictors\\Oxfordshire_Flood_Susceptibility_GitHub.zip",
+    "citation_url_needs_update": true,
+    "licence_needs_manual_selection": true,
+    "raw_data_should_be_publicly_uploaded": false,
+    "model_refitted_section37": false,
+    "threshold_changed_section37": false,
+    "created": "2026-10-04T11:22:15"
+}
