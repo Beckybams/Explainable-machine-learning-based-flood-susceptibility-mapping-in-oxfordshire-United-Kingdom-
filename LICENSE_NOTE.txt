@@ -1,0 +1,7 @@
+No software licence has been automatically assigned.
+
+Before publishing this repository publicly, choose an appropriate source-code licence.
+
+Verify that redistribution of included figures, tables, and derived materials is permitted.
+
+Raw third-party spatial datasets are intentionally excluded.
