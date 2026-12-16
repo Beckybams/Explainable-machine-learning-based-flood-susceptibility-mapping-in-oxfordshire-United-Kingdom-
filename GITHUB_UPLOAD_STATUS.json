@@ -1,0 +1,14 @@
+{
+    "project_title": "Explainable Machine Learning-Based Flood Susceptibility Mapping in Oxfordshire, United Kingdom, Incorporating Rainfall-Extreme Predictors",
+    "repository_structure_complete": true,
+    "readme_contains_project_title": true,
+    "readme_contains_spatial_validation": true,
+    "readme_contains_data_availability": true,
+    "files_over_100mb": 0,
+    "blocked_large_data_files": 0,
+    "github_url_placeholder_still_present": true,
+    "github_zip_size_mb": 45.998820304870605,
+    "github_ready_for_upload": true,
+    "model_refitted": false,
+    "threshold_changed": false
+}
