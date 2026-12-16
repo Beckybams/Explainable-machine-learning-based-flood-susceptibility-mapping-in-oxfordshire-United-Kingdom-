@@ -1,0 +1,34 @@
+GITHUB REPOSITORY INFORMATION
+================================================================================
+
+Repository name:
+oxfordshire-flood-susceptibility-ml
+
+Repository description:
+Explainable machine-learning workflow for spatial flood susceptibility mapping in Oxfordshire, UK, incorporating rainfall-extreme predictors and spatial validation.
+
+Recommended visibility:
+Public, subject to data/licensing checks
+
+Recommended topics:
+flood-susceptibility, machine-learning, explainable-ai, geospatial, gis, oxfordshire, flood-risk, spatial-cross-validation, rainfall-extremes, random-forest, xgboost, lightgbm, shap, remote-sensing, python
+
+Primary language:
+Python
+
+Study area:
+Oxfordshire, United Kingdom
+
+Analysis CRS:
+British National Grid (EPSG:27700)
+
+Raster resolution:
+30 m
+
+Main repository ZIP:
+C:\Users\desmo\Explainable Machine Learning-Based Flood Susceptibility Mapping in Oxfordshire, United Kingdom, Incorporating Rainfall-Extreme Predictors\Oxfordshire_Flood_Susceptibility_GitHub.zip
+
+IMPORTANT:
+Do not upload raw third-party spatial datasets unless their licences explicitly permit redistribution.
+
+Do not upload large intermediate rasters or trained model objects unless there is a specific reproducibility reason and GitHub/LFS requirements are addressed.

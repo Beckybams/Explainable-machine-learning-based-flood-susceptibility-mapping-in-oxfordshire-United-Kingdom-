@@ -1,0 +1,32 @@
+GITHUB PUBLICATION CHECKLIST
+================================================================================
+
+[ ] Create GitHub repository
+
+[ ] Use repository name: oxfordshire-flood-susceptibility-ml
+
+[ ] Extract GitHub ZIP archive
+
+[ ] Upload repository contents
+
+[ ] Verify README renders correctly
+
+[ ] Verify figures render correctly
+
+[ ] Verify CSV tables render correctly
+
+[ ] Add recommended repository topics
+
+[ ] Replace GitHub URL placeholder in CITATION.cff
+
+[ ] Select appropriate software licence
+
+[ ] Confirm no restricted raw datasets were uploaded
+
+[ ] Confirm no file exceeds GitHub upload limits
+
+[ ] Confirm no passwords, credentials or API keys are present
+
+[ ] Verify repository from a logged-out/private browser window
+
+[ ] Copy final GitHub URL into manuscript Data/Code Availability section
