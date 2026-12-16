@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Large geospatial data
+*.tif
+*.tiff
+*.img
+*.vrt
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+
+# Model binaries
+*.joblib
+*.pkl
+*.pickle
+*.model
+
+# Large arrays
+*.npy
+*.npz
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# Temporary
+*.tmp
+*.log

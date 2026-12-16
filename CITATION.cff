@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated research article."
+title: "Explainable Machine Learning-Based Flood Susceptibility Mapping in Oxfordshire, United Kingdom, Incorporating Rainfall-Extreme Predictors"
+type: software
+authors:
+  - family-names: Eteh
+    given-names: Desmond
+repository-code: "ADD_GITHUB_REPOSITORY_URL_HERE"
+keywords:
+  - flood susceptibility
+  - machine learning
+  - Oxfordshire
+  - spatial cross-validation
+  - GIS
+  - explainable AI
+  - rainfall extremes
