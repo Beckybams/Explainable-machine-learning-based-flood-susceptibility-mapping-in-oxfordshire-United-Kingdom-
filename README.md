@@ -137,6 +137,4 @@ The final analysis was conducted using Python 3.12.
 
 Package versions are provided in `metadata/Software_Package_Versions.csv` when available.
 
-## Disclaimer
 
-The resulting map represents relative modelled flood susceptibility and should not be interpreted as an official regulatory flood-risk product.
