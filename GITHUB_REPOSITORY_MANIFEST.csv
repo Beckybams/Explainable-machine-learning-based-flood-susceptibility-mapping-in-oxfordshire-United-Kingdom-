@@ -1,0 +1,181 @@
+relative_path,size_mb
+.gitignore,0.0004024505615234375
+CITATION.cff,0.0005130767822265625
+code\AI-Based Infrastructure Climate Vulnerability Assessment in Oxfordshire.ipynb,1.542043685913086
+code\AI-Based Rainfall Anomaly Impact Assessment on Vegetation Stress.ipynb,0.12294673919677734
+code\AI-Based Urban Flood Exposure .ipynb,0.22378826141357422
+code\AI-Based Urban Flood Exposure Mapping for Buildings and Roads.ipynb,0.1043853759765625
+code\Explainable AI-Based Geology-Controlled Flood Susceptibility Modelling.ipynb,0.09669208526611328
+code\Explainable Machine Learning-Based Flood Susceptibility Mapping .ipynb,0.36341285705566406
+code\Flood-Drought-Vegetation Multi-Hazard Risk Mapping.ipynb,0.21839427947998047
+code\GIS and ML-Based Climate Resilience Mapping of Green Infrastructure.ipynb,0.10121440887451172
+code\Graph-Based GeoAI for Predicting Multi-Service Accessibility.ipynb,0.1252889633178711
+code\Graph-Based Machine Learning and Network Analysis of Rural–Urban.ipynb,0.2268238067626953
+code\Graph-Based Machine Learning for Healthcare Accessibility Resilience u.ipynb,0.21814346313476562
+code\Historical Flood Validation Using Machine Learning and GIS.ipynb,0.23265933990478516
+code\Hull_Flood_ML_Anaconda_Jupyter.ipynb,0.021409988403320312
+code\Hull_Surface_Water_Flood_ML_GIS_Notepad_Code.py,0.030239105224609375
+code\Hull_Surface_Water_Flood_ML_Workflow.ipynb,0.04990386962890625
+code\Machine Learning and GIS-Based Surface Water Flood Vulnerability.ipynb,5.304409980773926
+code\Machine Learning-Based Agricultural Drought Stress Mapping.ipynb,0.09186649322509766
+code\Machine Learning-Based Ecosystem and Vegetation Health Classification.ipynb,0.8903169631958008
+code\MACHINE LEARNING-BASED FLOOD SUSCEPTIBILITY MAPPING and DEEP LEARING.ipynb,2.597562789916992
+code\Machine Learning-Based Multi-Hazard Climate Vulnerability Mapping.ipynb,0.7427711486816406
+code\oxfordshire_alignment_clipping_automation(1).ipynb,0.04673480987548828
+code\oxfordshire_complete_workflow_from_beginning.ipynb,0.056899070739746094
+code\oxfordshire_minimal_vegetation_health_complete_workflow.ipynb,0.030969619750976562
+code\tower_hamlets_BOUNDARY_CLIPPED_ALL_DATA_AI_SHAPE_1780467106.ipynb,0.15175342559814453
+code\tower_hamlets_complete_flood_ml_workflow_final_no_clip_error_1780436253.ipynb,0.1685323715209961
+code\tower_hamlets_complete_flood_ml_workflow_fixed_rainfall_1780432847(1).ipynb,0.14029502868652344
+code\Tower_Hamlets_COMPLETE_FROM_BEGINNING_AI_Flood_OSM_Fallback_1780499319.ipynb,0.13329792022705078
+code\Tower_Hamlets_Explainable_ML_Flood_Vulnerability.ipynb,0.09492015838623047
+code\tower_hamlets_final_maps_asset_safe_no_false_overlap_1780486743.ipynb,0.048030853271484375
+code\tower_hamlets_final_maps_like_uploaded_workflow_1780477792.ipynb,0.4562807083129883
+code\tower_hamlets_flood_vulnerability_complete_workflow_1780431026.ipynb,0.08794116973876953
+code\Tower_Hamlets_Flood_Vulnerability_Error_Safe_Workflow_1780430262.ipynb,0.12220191955566406
+code\tower_hamlets_landcover_environmental_vulnerability_CORRECTED_V3.ipynb,0.6988716125488281
+code\tower_hamlets_landcover_environmental_vulnerability_FINAL_CORRECTED.ipynb,0.11116790771484375
+code\tower_hamlets_landcover_environmental_vulnerability_FINAL_CORRECTED_V2.ipynb,0.1112833023071289
+code\tower_hamlets_landcover_environmental_vulnerability_workflow.ipynb,0.10751914978027344
+code\tower_hamlets_landcover_environmental_vulnerability_workflow_ROADS_FIXED.ipynb,0.06553363800048828
+code\tower_hamlets_osm_building_roads_fix_1780488703(1).ipynb,0.031683921813964844
+code\tower_hamlets_osm_building_roads_fix_1780488703.ipynb,2.224064826965332
+code\Untitled.ipynb,1.1929006576538086
+code\untitled.py,0.0
+code\Untitled1.ipynb,3.979067802429199
+code\untitled1.py,0.0
+code\Untitled10.ipynb,0.046375274658203125
+code\Untitled11.ipynb,0.028603553771972656
+code\Untitled12.ipynb,0.02288818359375
+code\Untitled13.ipynb,0.1273651123046875
+code\Untitled14.ipynb,1.574397087097168
+code\Untitled15.ipynb,0.5075454711914062
+code\Untitled16.ipynb,0.7088336944580078
+code\Untitled17.ipynb,0.000583648681640625
+code\Untitled18.ipynb,0.000583648681640625
+code\Untitled19.ipynb,0.000583648681640625
+code\Untitled2.ipynb,17.55500030517578
+code\untitled2.py,0.0
+code\Untitled20.ipynb,0.000583648681640625
+code\Untitled21.ipynb,6.866455078125e-05
+code\Untitled22.ipynb,0.000583648681640625
+code\Untitled23.ipynb,2.208197593688965
+code\Untitled24.ipynb,1.147791862487793
+code\Untitled25.ipynb,0.0031023025512695312
+code\Untitled26.ipynb,0.0014963150024414062
+code\Untitled27.ipynb,0.003021240234375
+code\Untitled28.ipynb,0.08451271057128906
+code\Untitled29.ipynb,0.601902961730957
+code\Untitled3.ipynb,0.31984615325927734
+code\untitled3.py,0.0
+code\Untitled30.ipynb,0.02591228485107422
+code\Untitled31.ipynb,0.027355194091796875
+code\Untitled32.ipynb,0.24226856231689453
+code\Untitled33.ipynb,6.866455078125e-05
+code\Untitled34.ipynb,0.04697418212890625
+code\Untitled35.ipynb,5.690107345581055
+code\Untitled36.ipynb,0.11929798126220703
+code\Untitled37.ipynb,0.22778797149658203
+code\Untitled38.ipynb,0.10498332977294922
+code\Untitled39.ipynb,0.6021757125854492
+code\Untitled4.ipynb,2.2398176193237305
+code\untitled4.py,0.0
+code\Untitled40.ipynb,0.15977096557617188
+code\Untitled41.ipynb,0.0854043960571289
+code\Untitled42.ipynb,0.2651557922363281
+code\Untitled43.ipynb,0.19808578491210938
+code\Untitled44.ipynb,0.00032138824462890625
+code\Untitled45.ipynb,0.15462493896484375
+code\Untitled46.ipynb,0.02355480194091797
+code\Untitled47.ipynb,0.0978097915649414
+code\Untitled48.ipynb,0.06159400939941406
+code\Untitled49.ipynb,0.11139488220214844
+code\Untitled5.ipynb,0.03316974639892578
+code\Untitled50.ipynb,0.0005893707275390625
+code\Untitled51.ipynb,0.008568763732910156
+code\Untitled52.ipynb,0.0053386688232421875
+code\Untitled6.ipynb,0.021703720092773438
+code\Untitled7.ipynb,6.866455078125e-05
+code\Untitled8.ipynb,0.028985023498535156
+code\Untitled9.ipynb,0.055083274841308594
+code\Urban Green Space Decline and Climate Adaptation Priority Mapping.ipynb,0.10657405853271484
+DATA_AVAILABILITY.md,0.0006608963012695312
+docs\Brier_Score_and_Calibration_Reviewer_Response_Note.txt,0.00041294097900390625
+docs\Categorical_Predictor_Method_Note.txt,0.0005025863647460938
+docs\Correlated_Predictor_Reviewer_Response_Note.txt,0.0004978179931640625
+docs\Final_Methodological_Audit_Note.txt,0.001163482666015625
+docs\Final_Model_Locking_and_Threshold_Method_Note.txt,0.0010671615600585938
+docs\Final_Performance_Figure_Method_Note.txt,0.0005846023559570312
+docs\Final_Spatial_Test_Evaluation_Method_Note.txt,0.0010137557983398438
+docs\Final_Test_Bootstrap_Confidence_Interval_Method_Note.txt,0.0007476806640625
+docs\Flood_Susceptibility_Mapping_Method_Note.txt,0.000789642333984375
+docs\Flood_Zone_External_Validation_Method_Note.txt,0.0009412765502929688
+docs\Grouped_Permutation_Importance_Method_Note.txt,0.0011110305786132812
+docs\Historical_Flood_Target_Method_Note.txt,0.00042247772216796875
+docs\Hyperparameter_Tuning_Method_Note.txt,0.0007381439208984375
+docs\Model_Benchmark_Spatial_CV_Method_Note.txt,0.0009660720825195312
+docs\Predictor_Correlation_Interpretation_Method_Note.txt,0.000782012939453125
+docs\Publication_Figure_Method_Note.txt,0.000789642333984375
+docs\Raw_Model_Matrix_Method_Note.txt,0.0006389617919921875
+docs\Reviewer_1_Response_Draft.txt,0.005062103271484375
+docs\Revised_Manuscript_Methods_Summary.txt,0.002452850341796875
+docs\Revised_Manuscript_Results_Summary.txt,0.0020294189453125
+docs\Section8_Occupancy_Method_Note.txt,0.0005235671997070312
+docs\SHAP_Explanation_Method_Note.txt,0.0006074905395507812
+docs\Spatial_Block_Size_Sensitivity_Method_Note.txt,0.0009136199951171875
+docs\Spatial_CV_Preprocessing_Method_Note.txt,0.0008344650268554688
+docs\Spatial_Validation_Method_Note.txt,0.000637054443359375
+docs\Temporal_Leakage_Method_Note.txt,0.0005626678466796875
+docs\Terrain_Hydrology_Method_Note.txt,0.0007991790771484375
+environment.yml,0.00028324127197265625
+figures\Figure_Final_Flood_Susceptibility_Map.png,1.3768768310546875
+figures\Figure_Final_Spatial_Test_Confusion_Matrix.png,0.16023731231689453
+figures\Figure_Final_Spatial_Test_Confusion_Matrix_Normalised.png,0.18384552001953125
+figures\Figure_Final_Spatial_Test_Precision_Recall.png,0.2628927230834961
+figures\Figure_Final_Spatial_Test_ROC.png,0.3131237030029297
+figures\Figure_Final_Test_Reliability.png,0.3041362762451172
+figures\Figure_Flood_Zone_External_Concordance.png,0.20372295379638672
+figures\Figure_Grouped_Permutation_Importance.png,0.3012428283691406
+figures\Figure_Grouped_SHAP_Importance.png,0.2839326858520508
+figures\Figure_Predictor_Spearman_Correlation.png,0.7189111709594727
+figures\Figure_Spatial_Block_Size_Sensitivity.png,0.22442626953125
+figures\Flood_Susceptibility_Map.pdf,0.5897951126098633
+figures\Flood_Susceptibility_Map.png,1.8389577865600586
+figures\Flood_Susceptibility_Map_Caption.txt,0.0004711151123046875
+LICENSE_NOTE.txt,0.00028896331787109375
+metadata\Final_Reproducibility_Record.json,0.0031042098999023438
+metadata\Final_Submission_Readiness_Checklist.csv,0.0027790069580078125
+metadata\Final_Submission_Status.json,0.0004119873046875
+metadata\Software_Package_Versions.csv,0.00029468536376953125
+README.md,0.0043163299560546875
+requirements.txt,0.0002155303955078125
+tables\Final_Spatial_Test_Confusion_Counts.csv,0.00015544891357421875
+tables\Final_Spatial_Test_Confusion_Matrix.csv,8.106231689453125e-05
+tables\Final_Spatial_Test_Confusion_Matrix_Summary.csv,0.0001983642578125
+tables\Final_Spatial_Test_Metric_95CI.csv,0.0008440017700195312
+tables\Final_Spatial_Test_Metrics.csv,0.00054168701171875
+tables\Final_Spatial_Test_Precision_Recall_Curve_Data.csv,0.021228790283203125
+tables\Final_Spatial_Test_Predictions.csv,14.194296836853027
+tables\Final_Spatial_Test_ROC_Curve_Data.csv,0.02162933349609375
+tables\Final_Test_Calibration_Reliability_Bins.csv,0.001140594482421875
+tables\Final_Test_Calibration_Summary.csv,0.000476837158203125
+tables\Final_Test_Spatial_Blocks.csv,0.001495361328125
+tables\Flood_Zone_External_Validation_Summary.csv,0.0008449554443359375
+tables\Grouped_Permutation_Importance_Repeats.csv,0.020416259765625
+tables\Grouped_Permutation_Importance_Summary.csv,0.00412750244140625
+tables\Manuscript_Calibration_Summary_Table.csv,0.0002841949462890625
+tables\Manuscript_External_Validation_Table.csv,0.00024509429931640625
+tables\Manuscript_Final_Model_Performance_Table.csv,0.0004787445068359375
+tables\Manuscript_Final_Test_Performance_with_95CI.csv,0.0010423660278320312
+tables\Manuscript_Spatial_Block_Sensitivity_Table.csv,0.00041961669921875
+tables\Manuscript_Top_Grouped_Permutation_Importance.csv,0.00034427642822265625
+tables\Manuscript_Top_SHAP_Importance.csv,0.00032138824462890625
+tables\Master_Manuscript_Results_Table.csv,0.0011167526245117188
+tables\Numeric_Predictor_Spearman_Correlation_Matrix.csv,0.010636329650878906
+tables\Numeric_Predictor_Spearman_Correlation_Pairs.csv,0.019173622131347656
+tables\Predictor_Correlation_Importance_Context.csv,0.0024728775024414062
+tables\Reviewer_1_Methodological_Compliance_Checklist.csv,0.0015096664428710938
+tables\SHAP_Grouped_Original_Predictor_Importance.csv,0.0028858184814453125
+tables\SHAP_Processed_Feature_Importance.csv,0.0032224655151367188
+tables\Spatial_Block_Size_Sensitivity_Fold_Results.csv,0.0024738311767578125
+tables\Spatial_Block_Size_Sensitivity_Summary.csv,0.000858306884765625
