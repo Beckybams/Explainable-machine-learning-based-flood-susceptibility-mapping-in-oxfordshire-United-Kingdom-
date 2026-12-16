@@ -1,0 +1,23 @@
+name: oxfordshire_flood_ml
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - geopandas
+  - rasterio
+  - scipy
+  - scikit-learn
+  - joblib
+  - numba
+  - matplotlib
+  - pyproj
+  - xgboost
+  - lightgbm
+  - shap
+  - pip
+  - pip:
+      - pysheds
